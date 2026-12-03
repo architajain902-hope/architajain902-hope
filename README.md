@@ -39,3 +39,5 @@
 | **Stale Detector** | Collaborative AI-powered repository and content freshness analyzer | [Code](https://github.com) |
 
 ---
+**[🌐 Live Portfolio](https://vercel.app)** • **[💼 LinkedIn](https://linkedin.com)** • **[✉️ Email](mailto:architajain902@gmail.com)**
+
