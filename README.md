@@ -4,9 +4,7 @@
 
 **B.Tech CSE (IoT) Undergraduate @ SATI Vidisha '30 | GDG Core Member | Full-Stack Web & Generative AI Builder**
 
-[![Portfolio](https://shields.io)](https://vercel.app)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:architajain902@gmail.com)
+
 
 </div>
 
