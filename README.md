@@ -39,10 +39,3 @@
 | **Stale Detector** | Collaborative AI-powered repository and content freshness analyzer | [Code](https://github.com) |
 
 ---
-
-<div align="center">
-
-![GitHub Stats](https://vercel.app)
-![Top Languages](https://vercel.app)
-
-</div>
